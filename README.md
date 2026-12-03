@@ -12,3 +12,8 @@ End-to-end clinical data cleaning, non-parametric group comparison, and binary c
   - Logistic Regression: 0.9958 CV ROC-AUC, 0.9960 test ROC-AUC, and 0.965 test accuracy[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span).
   - Random Forest: 0.9880 CV ROC-AUC, 0.9944 test ROC-AUC, and 0.974 test accuracy, led by `perimeter_worst` (0.1431) and `area_worst` (0.1424)[span_18](start_span)[span_18](end_span)[span_19](start_span)[span_19](end_span).
 - Outputs: Exports cleaned data, group comparison summaries, feature importances, and visualizations (`top_feature_importances.png`, `malignant_vs_benign_comparison.png`, and `pct_diff_log_scale.png`)[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span).
+
+## Visualizations
+
+![Top Predictive Features](IMG_8210.jpeg)
+![Malignant vs. Benign Comparison](IMG_8212.jpeg)
